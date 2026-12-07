@@ -2,6 +2,16 @@
 
 [下载 3.0.0先行版v2](https://github.com/Szy-Cathay/TheAssetEditor-CN/releases/tag/v3.0.0.2) · [国内更新源](https://gitee.com/szy-cathay/AssetEditor-CN-Downloads/releases) · [查看上游项目](https://github.com/donkeyProgramming/TheAssetEditor) · [问题反馈](https://github.com/Szy-Cathay/TheAssetEditor-CN/issues)
 
+> [!IMPORTANT]
+> **项目停止更新说明**
+>
+> 本仓库自即日起停止更新（暂不归档，历史版本与源码仍可正常查阅和下载）。
+>
+> 目前 ChaosRobie 已接手原版 [The Asset Editor](https://github.com/donkeyProgramming/TheAssetEditor)（原由 Ole 维护）并重新启动持续更新，同时正结合原版架构的适配情况，陆续合入一部分由 Asset Editor 国区版（AECN）新增和改进的功能（受适配度影响，不一定包含全部改动）。
+>
+> 此外，原版 Asset Editor 现已支持插件的开发与安装。后续我将转为直接面向原版 Asset Editor 开发插件，不再继续维护这个独立的国区下游版本。欢迎前往原版仓库关注最新进展：
+> - 原版 Asset Editor 仓库：[donkeyProgramming/TheAssetEditor](https://github.com/donkeyProgramming/TheAssetEditor)
+
 > **仓库来源**
 >
 > 本仓库源自 [donkeyProgramming/TheAssetEditor](https://github.com/donkeyProgramming/TheAssetEditor)，是面向中国大陆用户独立维护的下游版本，并非上游官方中文版。
